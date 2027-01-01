@@ -1,0 +1,4 @@
+.cloud-bar { position: sticky; top: 0; z-index: 1000; padding: 8px 14px; font-size: 14px; line-height: 1.4; text-align: center; }
+.cloud-bar.backup { background: #e0e7ff; color: #1e1b4b; border-bottom: 1px solid #a5b4fc; }
+.cloud-bar.off { background: #fff3cd; color: #5c4400; border-bottom: 1px solid #f0d78c; }
+#register-form .small a, #login-form .small a { color: inherit; }

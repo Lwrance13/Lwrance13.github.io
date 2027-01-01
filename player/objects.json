@@ -1,0 +1,1966 @@
+{
+"cats": {
+"kendaraan": "Kendaraan",
+"hewan": "Hewan",
+"perabot": "Perabot rumah",
+"dapur": "Dapur",
+"makanan": "Makanan & minuman",
+"toko": "Toko & jalan",
+"hiburan": "Hiburan",
+"alam": "Alam",
+"kemah": "Kemah & kerja",
+"horor": "Horor",
+"lainnya": "Lainnya"
+},
+"objects": {
+"motor": {
+"label": "Motor parkir",
+"cat": "kendaraan",
+"kind": "big",
+"size": 2.185,
+"model": "",
+"aliases": [
+"motor",
+"sepeda motor",
+"ojek",
+"ojol",
+"parkiran",
+"parkir"
+],
+"fit": "len"
+},
+"mobil": {
+"label": "Mobil",
+"cat": "kendaraan",
+"kind": "big",
+"size": 4.83,
+"model": "car/sedan",
+"aliases": [
+"mobil",
+"sedan"
+],
+"fit": "len"
+},
+"helikopter": {
+"label": "Helikopter",
+"cat": "kendaraan",
+"kind": "big",
+"size": 10.35,
+"model": "",
+"aliases": [
+"helikopter",
+"heli"
+],
+"fit": "len"
+},
+"sepeda": {
+"label": "Sepeda",
+"cat": "kendaraan",
+"kind": "big",
+"size": 1.955,
+"model": "",
+"aliases": [
+"sepeda",
+"gowes"
+],
+"fit": "len"
+},
+"gerobak": {
+"label": "Gerobak jualan",
+"cat": "toko",
+"kind": "big",
+"size": 2.07,
+"model": "",
+"aliases": [
+"gerobak",
+"pedagang kaki lima",
+"abang-abang",
+"tukang bakso",
+"tukang sate"
+],
+"fit": "len"
+},
+"lampu": {
+"label": "Lampu jalan",
+"cat": "toko",
+"kind": "mid",
+"size": 5.175,
+"model": "",
+"aliases": [
+"lampu jalan",
+"tiang lampu"
+]
+},
+"taksi": {
+"label": "Taksi",
+"cat": "kendaraan",
+"kind": "big",
+"size": 4.945,
+"model": "car/taxi",
+"aliases": [
+"taksi",
+"taxi"
+],
+"fit": "len"
+},
+"suv": {
+"label": "Mobil SUV",
+"cat": "kendaraan",
+"kind": "big",
+"size": 5.29,
+"model": "car/suv",
+"aliases": [
+"suv",
+"mobil besar"
+],
+"fit": "len"
+},
+"mobil_mewah": {
+"label": "Mobil mewah",
+"cat": "kendaraan",
+"kind": "big",
+"size": 5.52,
+"model": "car/suv-luxury",
+"aliases": [
+"mobil mewah",
+"mobil sultan",
+"mobil mahal",
+"orang kaya"
+],
+"fit": "len"
+},
+"mobil_sport": {
+"label": "Mobil sport",
+"cat": "kendaraan",
+"kind": "big",
+"size": 5.06,
+"model": "car/sedan-sports",
+"aliases": [
+"mobil sport",
+"mobil balap"
+],
+"fit": "len"
+},
+"ambulans": {
+"label": "Ambulans",
+"cat": "kendaraan",
+"kind": "big",
+"size": 6.325,
+"model": "car/ambulance",
+"aliases": [
+"ambulans",
+"ambulance"
+],
+"fit": "len"
+},
+"mobil_polisi": {
+"label": "Mobil polisi",
+"cat": "kendaraan",
+"kind": "big",
+"size": 5.29,
+"model": "car/police",
+"aliases": [
+"polisi",
+"mobil polisi",
+"patroli"
+],
+"fit": "len"
+},
+"pemadam": {
+"label": "Mobil pemadam",
+"cat": "kendaraan",
+"kind": "big",
+"size": 8.05,
+"model": "car/firetruck",
+"aliases": [
+"pemadam",
+"damkar",
+"kebakaran"
+],
+"fit": "len"
+},
+"truk_sampah": {
+"label": "Truk sampah",
+"cat": "kendaraan",
+"kind": "big",
+"size": 8.05,
+"model": "car/garbage-truck",
+"aliases": [
+"truk sampah",
+"tukang sampah"
+],
+"fit": "len"
+},
+"truk": {
+"label": "Truk",
+"cat": "kendaraan",
+"kind": "big",
+"size": 8.05,
+"model": "car/truck",
+"aliases": [
+"truk",
+"truck"
+],
+"fit": "len"
+},
+"van": {
+"label": "Mobil van / angkot",
+"cat": "kendaraan",
+"kind": "big",
+"size": 5.52,
+"model": "car/van",
+"aliases": [
+"van",
+"mobil travel",
+"angkot",
+"angkutan umum",
+"mikrolet",
+"metromini",
+"bus",
+"bis kota"
+],
+"fit": "len"
+},
+"mobil_box": {
+"label": "Mobil boks kurir",
+"cat": "kendaraan",
+"kind": "big",
+"size": 5.98,
+"model": "car/delivery",
+"aliases": [
+"kurir",
+"mobil boks",
+"ekspedisi"
+],
+"fit": "len"
+},
+"traktor": {
+"label": "Traktor",
+"cat": "kendaraan",
+"kind": "big",
+"size": 4.14,
+"model": "car/tractor",
+"aliases": [
+"traktor",
+"sawah",
+"petani"
+],
+"fit": "len"
+},
+"gokart": {
+"label": "Gokart",
+"cat": "kendaraan",
+"kind": "big",
+"size": 2.07,
+"model": "car/kart-oobi",
+"aliases": [
+"gokart"
+],
+"fit": "len"
+},
+"kereta": {
+"label": "Kereta api",
+"cat": "kendaraan",
+"kind": "big",
+"size": 16.1,
+"model": "train/train-locomotive-passenger-a",
+"aliases": [
+"kereta",
+"kereta api",
+"stasiun",
+"krl"
+],
+"fit": "len"
+},
+"trem": {
+"label": "Trem",
+"cat": "kendaraan",
+"kind": "big",
+"size": 13.8,
+"model": "train/train-tram-classic",
+"aliases": [
+"trem"
+],
+"fit": "len"
+},
+"perahu": {
+"label": "Perahu dayung",
+"cat": "kendaraan",
+"kind": "big",
+"size": 4.025,
+"model": "watercraft/boat-row-small",
+"aliases": [
+"perahu",
+"sampan",
+"dayung"
+],
+"fit": "len"
+},
+"perahu_nelayan": {
+"label": "Perahu nelayan",
+"cat": "kendaraan",
+"kind": "big",
+"size": 6.9,
+"model": "watercraft/boat-fishing-small",
+"aliases": [
+"nelayan",
+"perahu nelayan",
+"mancing"
+],
+"fit": "len"
+},
+"speedboat": {
+"label": "Speedboat",
+"cat": "kendaraan",
+"kind": "big",
+"size": 6.9,
+"model": "watercraft/boat-speed-a",
+"aliases": [
+"speedboat",
+"perahu cepat"
+],
+"fit": "len"
+},
+"kapal": {
+"label": "Kapal",
+"cat": "kendaraan",
+"kind": "big",
+"size": 23.0,
+"model": "watercraft/ship-small",
+"aliases": [
+"kapal",
+"pelabuhan"
+],
+"fit": "len"
+},
+"kapal_pesiar": {
+"label": "Kapal pesiar",
+"cat": "kendaraan",
+"kind": "big",
+"size": 34.5,
+"model": "watercraft/ship-ocean-liner-small",
+"aliases": [
+"kapal pesiar",
+"kapal laut"
+],
+"fit": "len"
+},
+"perahu_layar": {
+"label": "Perahu layar",
+"cat": "kendaraan",
+"kind": "big",
+"size": 6.9,
+"model": "watercraft/boat-sail-a",
+"aliases": [
+"perahu layar"
+],
+"fit": "len"
+},
+"kontainer": {
+"label": "Peti kemas",
+"cat": "toko",
+"kind": "big",
+"size": 6.9,
+"model": "watercraft/cargo-container-a",
+"aliases": [
+"kontainer",
+"peti kemas",
+"gudang"
+],
+"fit": "len"
+},
+"kucing": {
+"label": "Kucing",
+"cat": "hewan",
+"kind": "animal",
+"size": 0.46,
+"model": "cube-pets/animal-cat",
+"aliases": [
+"kucing",
+"meong",
+"kitten",
+"anak kucing"
+]
+},
+"anjing": {
+"label": "Anjing",
+"cat": "hewan",
+"kind": "animal",
+"size": 0.632,
+"model": "cube-pets/animal-dog",
+"aliases": [
+"anjing",
+"guguk",
+"doggy"
+]
+},
+"ayam": {
+"label": "Ayam",
+"cat": "hewan",
+"kind": "animal",
+"size": 0.46,
+"model": "cube-pets/animal-chick",
+"aliases": [
+"ayam",
+"anak ayam",
+"kokok",
+"berkokok"
+]
+},
+"sapi": {
+"label": "Sapi",
+"cat": "hewan",
+"kind": "animal",
+"size": 1.61,
+"model": "cube-pets/animal-cow",
+"aliases": [
+"sapi",
+"kurban",
+"qurban",
+"susu sapi"
+]
+},
+"kambing": {
+"label": "Kambing",
+"cat": "hewan",
+"kind": "animal",
+"size": 1.035,
+"model": "cube-pets/animal-deer",
+"aliases": [
+"kambing",
+"domba",
+"rusa"
+]
+},
+"babi": {
+"label": "Babi",
+"cat": "hewan",
+"kind": "animal",
+"size": 0.805,
+"model": "cube-pets/animal-pig",
+"aliases": [
+"babi"
+]
+},
+"kelinci": {
+"label": "Kelinci",
+"cat": "hewan",
+"kind": "animal",
+"size": 0.46,
+"model": "cube-pets/animal-bunny",
+"aliases": [
+"kelinci"
+]
+},
+"monyet": {
+"label": "Monyet",
+"cat": "hewan",
+"kind": "animal",
+"size": 0.805,
+"model": "cube-pets/animal-monkey",
+"aliases": [
+"monyet",
+"kera",
+"topeng monyet"
+]
+},
+"burung_beo": {
+"label": "Burung beo",
+"cat": "hewan",
+"kind": "animal",
+"size": 0.46,
+"model": "cube-pets/animal-parrot",
+"aliases": [
+"beo",
+"burung",
+"burung beo"
+]
+},
+"ikan": {
+"label": "Ikan",
+"cat": "hewan",
+"kind": "animal",
+"size": 0.46,
+"model": "cube-pets/animal-fish",
+"aliases": [
+"ikan",
+"akuarium"
+]
+},
+"harimau": {
+"label": "Harimau",
+"cat": "hewan",
+"kind": "animal",
+"size": 1.265,
+"model": "cube-pets/animal-tiger",
+"aliases": [
+"harimau",
+"macan"
+]
+},
+"singa": {
+"label": "Singa",
+"cat": "hewan",
+"kind": "animal",
+"size": 1.38,
+"model": "cube-pets/animal-lion",
+"aliases": [
+"singa"
+]
+},
+"gajah": {
+"label": "Gajah",
+"cat": "hewan",
+"kind": "animal",
+"size": 2.99,
+"model": "cube-pets/animal-elephant",
+"aliases": [
+"gajah"
+]
+},
+"jerapah": {
+"label": "Jerapah",
+"cat": "hewan",
+"kind": "animal",
+"size": 4.025,
+"model": "cube-pets/animal-giraffe",
+"aliases": [
+"jerapah"
+]
+},
+"panda": {
+"label": "Panda",
+"cat": "hewan",
+"kind": "animal",
+"size": 1.265,
+"model": "cube-pets/animal-panda",
+"aliases": [
+"panda"
+]
+},
+"rubah": {
+"label": "Rubah",
+"cat": "hewan",
+"kind": "animal",
+"size": 0.575,
+"model": "cube-pets/animal-fox",
+"aliases": [
+"rubah"
+]
+},
+"kepiting": {
+"label": "Kepiting",
+"cat": "hewan",
+"kind": "animal",
+"size": 0.345,
+"model": "cube-pets/animal-crab",
+"aliases": [
+"kepiting"
+]
+},
+"lebah": {
+"label": "Lebah",
+"cat": "hewan",
+"kind": "animal",
+"size": 0.287,
+"model": "cube-pets/animal-bee",
+"aliases": [
+"lebah",
+"tawon"
+]
+},
+"penguin": {
+"label": "Penguin",
+"cat": "hewan",
+"kind": "animal",
+"size": 0.805,
+"model": "cube-pets/animal-penguin",
+"aliases": [
+"penguin"
+]
+},
+"koala": {
+"label": "Koala",
+"cat": "hewan",
+"kind": "animal",
+"size": 0.69,
+"model": "cube-pets/animal-koala",
+"aliases": [
+"koala"
+]
+},
+"beruang": {
+"label": "Beruang",
+"cat": "hewan",
+"kind": "animal",
+"size": 1.61,
+"model": "cube-pets/animal-polar",
+"aliases": [
+"beruang"
+]
+},
+"ulat": {
+"label": "Ulat",
+"cat": "hewan",
+"kind": "animal",
+"size": 0.23,
+"model": "cube-pets/animal-caterpillar",
+"aliases": [
+"ulat"
+]
+},
+"sofa": {
+"label": "Sofa",
+"cat": "perabot",
+"kind": "mid",
+"size": 1.035,
+"model": "furniture/loungeSofa",
+"aliases": [
+"sofa",
+"kursi tamu"
+]
+},
+"kasur": {
+"label": "Kasur",
+"cat": "perabot",
+"kind": "mid",
+"size": 0.69,
+"model": "furniture/bedDouble",
+"aliases": [
+"kasur",
+"ranjang",
+"tempat tidur"
+]
+},
+"meja": {
+"label": "Meja",
+"cat": "perabot",
+"kind": "mid",
+"size": 0.897,
+"model": "furniture/table",
+"aliases": [
+"meja"
+]
+},
+"kursi": {
+"label": "Kursi",
+"cat": "perabot",
+"kind": "mid",
+"size": 1.092,
+"model": "furniture/chair",
+"aliases": [
+"kursi"
+]
+},
+"meja_belajar": {
+"label": "Meja belajar + kursi",
+"cat": "perabot",
+"kind": "mid",
+"size": 0.897,
+"model": "furniture/desk",
+"aliases": [
+"meja belajar",
+"belajar",
+"pr",
+"tugas"
+]
+},
+"komputer": {
+"label": "Komputer",
+"cat": "perabot",
+"kind": "small",
+"size": 0.517,
+"model": "furniture/computerScreen",
+"aliases": [
+"komputer",
+"pc",
+"ngoding",
+"game online"
+]
+},
+"laptop": {
+"label": "Laptop",
+"cat": "perabot",
+"kind": "small",
+"size": 0.345,
+"model": "furniture/laptop",
+"aliases": [
+"laptop",
+"skripsi",
+"ngerjain tugas",
+"begadang ngerjain"
+]
+},
+"tv": {
+"label": "Televisi",
+"cat": "perabot",
+"kind": "mid",
+"size": 1.035,
+"model": "furniture/televisionModern",
+"aliases": [
+"tv",
+"televisi",
+"nonton"
+]
+},
+"tv_jadul": {
+"label": "TV jadul",
+"cat": "perabot",
+"kind": "mid",
+"size": 0.69,
+"model": "furniture/televisionVintage",
+"aliases": [
+"tv jadul",
+"tv tabung"
+]
+},
+"radio": {
+"label": "Radio",
+"cat": "perabot",
+"kind": "small",
+"size": 0.287,
+"model": "furniture/radio",
+"aliases": [
+"radio"
+]
+},
+"speaker": {
+"label": "Speaker",
+"cat": "perabot",
+"kind": "mid",
+"size": 1.035,
+"model": "furniture/speaker",
+"aliases": [
+"speaker",
+"sound system",
+"musik keras"
+]
+},
+"rak_buku": {
+"label": "Rak buku",
+"cat": "perabot",
+"kind": "mid",
+"size": 2.185,
+"model": "furniture/bookcaseOpen",
+"aliases": [
+"rak buku",
+"perpustakaan",
+"buku-buku"
+]
+},
+"lemari": {
+"label": "Lemari",
+"cat": "perabot",
+"kind": "mid",
+"size": 2.185,
+"model": "furniture/bookcaseClosedDoors",
+"aliases": [
+"lemari"
+]
+},
+"lampu_lantai": {
+"label": "Lampu berdiri",
+"cat": "perabot",
+"kind": "mid",
+"size": 1.84,
+"model": "furniture/lampRoundFloor",
+"aliases": [
+"lampu kamar",
+"lampu berdiri",
+"lampu tidur",
+"lampu belajar"
+]
+},
+"kipas": {
+"label": "Kipas angin langit",
+"cat": "perabot",
+"kind": "mid",
+"size": 0.46,
+"model": "furniture/ceilingFan",
+"aliases": [
+"kipas",
+"kipas angin"
+]
+},
+"tanaman_pot": {
+"label": "Tanaman pot",
+"cat": "perabot",
+"kind": "mid",
+"size": 1.15,
+"model": "furniture/pottedPlant",
+"aliases": [
+"tanaman",
+"pot bunga",
+"tanaman hias"
+]
+},
+"karpet": {
+"label": "Karpet",
+"cat": "perabot",
+"kind": "mid",
+"size": 2.645,
+"model": "furniture/rugRectangle",
+"aliases": [
+"karpet",
+"tikar"
+],
+"fit": "len"
+},
+"bantal": {
+"label": "Bantal",
+"cat": "perabot",
+"kind": "small",
+"size": 0.345,
+"model": "furniture/pillow",
+"aliases": [
+"bantal"
+]
+},
+"boneka": {
+"label": "Boneka beruang",
+"cat": "perabot",
+"kind": "small",
+"size": 0.517,
+"model": "furniture/bear",
+"aliases": [
+"boneka",
+"teddy"
+]
+},
+"kardus": {
+"label": "Kardus",
+"cat": "perabot",
+"kind": "mid",
+"size": 0.575,
+"model": "furniture/cardboardBoxClosed",
+"aliases": [
+"kardus",
+"dus",
+"pindahan"
+]
+},
+"kardus_terbuka": {
+"label": "Kardus terbuka",
+"cat": "perabot",
+"kind": "mid",
+"size": 0.575,
+"model": "furniture/cardboardBoxOpen",
+"aliases": [
+"kardus terbuka",
+"bongkar"
+]
+},
+"tong_sampah": {
+"label": "Tong sampah",
+"cat": "perabot",
+"kind": "mid",
+"size": 0.92,
+"model": "furniture/trashcan",
+"aliases": [
+"tong sampah",
+"tempat sampah",
+"sampah"
+]
+},
+"toilet": {
+"label": "Toilet",
+"cat": "perabot",
+"kind": "mid",
+"size": 0.92,
+"model": "furniture/toilet",
+"aliases": [
+"toilet",
+"wc",
+"kamar mandi",
+"kebelet"
+]
+},
+"bak_mandi": {
+"label": "Bak mandi",
+"cat": "perabot",
+"kind": "mid",
+"size": 0.69,
+"model": "furniture/bathtub",
+"aliases": [
+"bak mandi",
+"mandi"
+]
+},
+"wastafel": {
+"label": "Wastafel",
+"cat": "perabot",
+"kind": "mid",
+"size": 1.035,
+"model": "furniture/bathroomSink",
+"aliases": [
+"wastafel",
+"cuci tangan"
+]
+},
+"mesin_cuci": {
+"label": "Mesin cuci",
+"cat": "perabot",
+"kind": "mid",
+"size": 1.035,
+"model": "furniture/washer",
+"aliases": [
+"mesin cuci",
+"nyuci",
+"laundry"
+]
+},
+"kulkas": {
+"label": "Kulkas",
+"cat": "dapur",
+"kind": "mid",
+"size": 2.07,
+"model": "furniture/kitchenFridge",
+"aliases": [
+"kulkas",
+"lemari es"
+]
+},
+"kompor": {
+"label": "Kompor",
+"cat": "dapur",
+"kind": "mid",
+"size": 1.035,
+"model": "furniture/kitchenStove",
+"aliases": [
+"kompor",
+"masak",
+"memasak"
+]
+},
+"microwave": {
+"label": "Microwave",
+"cat": "dapur",
+"kind": "small",
+"size": 0.345,
+"model": "furniture/kitchenMicrowave",
+"aliases": [
+"microwave"
+]
+},
+"blender": {
+"label": "Blender",
+"cat": "dapur",
+"kind": "small",
+"size": 0.402,
+"model": "furniture/kitchenBlender",
+"aliases": [
+"blender",
+"jus"
+]
+},
+"mesin_kopi": {
+"label": "Mesin kopi",
+"cat": "dapur",
+"kind": "small",
+"size": 0.46,
+"model": "furniture/kitchenCoffeeMachine",
+"aliases": [
+"mesin kopi",
+"barista"
+]
+},
+"pemanggang_roti": {
+"label": "Pemanggang roti",
+"cat": "dapur",
+"kind": "small",
+"size": 0.287,
+"model": "furniture/toaster",
+"aliases": [
+"toaster",
+"roti bakar"
+]
+},
+"tangga": {
+"label": "Tangga",
+"cat": "perabot",
+"kind": "mid",
+"size": 2.3,
+"model": "furniture/stairs",
+"aliases": [
+"tangga"
+]
+},
+"bangku": {
+"label": "Bangku",
+"cat": "perabot",
+"kind": "mid",
+"size": 0.575,
+"model": "furniture/bench",
+"aliases": [
+"bangku",
+"kursi panjang"
+]
+},
+"halte": {
+"label": "Halte",
+"cat": "toko",
+"kind": "big",
+"size": 3.45,
+"model": "retro-urban/roof-metal-poles",
+"aliases": [
+"halte",
+"halte bus",
+"nunggu bus",
+"menunggu bus",
+"bus terakhir"
+],
+"fit": "len"
+},
+"nasi_kotak": {
+"label": "Nasi kotak",
+"cat": "makanan",
+"kind": "small",
+"size": 0.138,
+"model": "food/styrofoam-dinner",
+"aliases": [
+"nasi kotak",
+"nasi bungkus",
+"makan siang"
+]
+},
+"mi": {
+"label": "Mangkuk mi",
+"cat": "makanan",
+"kind": "small",
+"size": 0.172,
+"model": "food/bowl-broth",
+"aliases": [
+"mi",
+"mie",
+"bakso",
+"soto",
+"mi instan",
+"mie ayam"
+]
+},
+"burger": {
+"label": "Burger",
+"cat": "makanan",
+"kind": "small",
+"size": 0.161,
+"model": "food/burger-cheese",
+"aliases": [
+"burger"
+]
+},
+"pizza": {
+"label": "Pizza",
+"cat": "makanan",
+"kind": "small",
+"size": 0.069,
+"model": "food/pizza",
+"aliases": [
+"pizza"
+]
+},
+"kentang_goreng": {
+"label": "Kentang goreng",
+"cat": "makanan",
+"kind": "small",
+"size": 0.207,
+"model": "food/fries",
+"aliases": [
+"kentang goreng"
+]
+},
+"donat": {
+"label": "Donat",
+"cat": "makanan",
+"kind": "small",
+"size": 0.069,
+"model": "food/donut-sprinkles",
+"aliases": [
+"donat"
+]
+},
+"kue_ultah": {
+"label": "Kue ulang tahun",
+"cat": "makanan",
+"kind": "small",
+"size": 0.345,
+"model": "food/cake-birthday",
+"aliases": [
+"kue ulang tahun",
+"ulang tahun",
+"ultah",
+"lilin"
+]
+},
+"kue": {
+"label": "Kue",
+"cat": "makanan",
+"kind": "small",
+"size": 0.172,
+"model": "food/cupcake",
+"aliases": [
+"kue",
+"cupcake"
+]
+},
+"roti": {
+"label": "Roti",
+"cat": "makanan",
+"kind": "small",
+"size": 0.138,
+"model": "food/bread",
+"aliases": [
+"roti"
+]
+},
+"es_krim": {
+"label": "Es krim",
+"cat": "makanan",
+"kind": "small",
+"size": 0.23,
+"model": "food/ice-cream",
+"aliases": [
+"es krim"
+]
+},
+"semangka": {
+"label": "Semangka",
+"cat": "makanan",
+"kind": "small",
+"size": 0.402,
+"model": "food/watermelon",
+"aliases": [
+"semangka"
+]
+},
+"pisang": {
+"label": "Pisang",
+"cat": "makanan",
+"kind": "small",
+"size": 0.23,
+"model": "food/banana",
+"aliases": [
+"pisang"
+]
+},
+"apel": {
+"label": "Apel",
+"cat": "makanan",
+"kind": "small",
+"size": 0.115,
+"model": "food/apple",
+"aliases": [
+"apel"
+]
+},
+"kelapa": {
+"label": "Kelapa",
+"cat": "makanan",
+"kind": "small",
+"size": 0.23,
+"model": "food/coconut",
+"aliases": [
+"kelapa",
+"es kelapa"
+]
+},
+"nanas": {
+"label": "Nanas",
+"cat": "makanan",
+"kind": "small",
+"size": 0.345,
+"model": "food/pineapple",
+"aliases": [
+"nanas"
+]
+},
+"telur": {
+"label": "Telur",
+"cat": "makanan",
+"kind": "small",
+"size": 0.081,
+"model": "food/egg",
+"aliases": [
+"telur"
+]
+},
+"sate": {
+"label": "Sate",
+"cat": "makanan",
+"kind": "small",
+"size": 0.057,
+"model": "food/skewer",
+"aliases": [
+"sate"
+]
+},
+"sushi": {
+"label": "Sushi",
+"cat": "makanan",
+"kind": "small",
+"size": 0.057,
+"model": "food/sushi-salmon",
+"aliases": [
+"sushi"
+]
+},
+"hot_dog": {
+"label": "Hot dog",
+"cat": "makanan",
+"kind": "small",
+"size": 0.081,
+"model": "food/hot-dog",
+"aliases": [
+"hot dog",
+"sosis"
+]
+},
+"ayam_goreng": {
+"label": "Daging/ayam goreng",
+"cat": "makanan",
+"kind": "small",
+"size": 0.115,
+"model": "food/meat-cooked",
+"aliases": [
+"ayam goreng",
+"daging",
+"rendang",
+"kfc"
+]
+},
+"panci": {
+"label": "Panci",
+"cat": "dapur",
+"kind": "small",
+"size": 0.23,
+"model": "food/pot-stew-lid",
+"aliases": [
+"panci",
+"sup",
+"rebus"
+]
+},
+"wajan": {
+"label": "Wajan",
+"cat": "dapur",
+"kind": "small",
+"size": 0.115,
+"model": "food/frying-pan",
+"aliases": [
+"wajan",
+"penggorengan",
+"goreng"
+]
+},
+"piring": {
+"label": "Piring",
+"cat": "dapur",
+"kind": "small",
+"size": 0.046,
+"model": "food/plate-dinner",
+"aliases": [
+"piring"
+]
+},
+"cangkir": {
+"label": "Cangkir kopi",
+"cat": "makanan",
+"kind": "small",
+"size": 0.115,
+"model": "food/cup-coffee",
+"aliases": [
+"cangkir",
+"ngopi",
+"kopi panas",
+"secangkir",
+"gelas",
+"segelas",
+"teh",
+"teh manis",
+"teh hangat",
+"ngeteh"
+]
+},
+"soda": {
+"label": "Minuman kaleng",
+"cat": "makanan",
+"kind": "small",
+"size": 0.149,
+"model": "food/soda-can",
+"aliases": [
+"soda",
+"minuman kaleng",
+"minuman dingin"
+]
+},
+"botol": {
+"label": "Botol minum",
+"cat": "makanan",
+"kind": "small",
+"size": 0.287,
+"model": "food/soda-bottle",
+"aliases": [
+"botol",
+"air mineral"
+]
+},
+"permen": {
+"label": "Permen lolipop",
+"cat": "makanan",
+"kind": "small",
+"size": 0.207,
+"model": "food/lollypop",
+"aliases": [
+"permen",
+"lolipop"
+]
+},
+"cokelat": {
+"label": "Cokelat",
+"cat": "makanan",
+"kind": "small",
+"size": 0.046,
+"model": "food/chocolate",
+"aliases": [
+"cokelat",
+"coklat"
+]
+},
+"kotak_pizza": {
+"label": "Kotak pizza",
+"cat": "makanan",
+"kind": "small",
+"size": 0.069,
+"model": "food/pizza-box",
+"aliases": [
+"kotak pizza",
+"pesan makanan"
+]
+},
+"rak_toko": {
+"label": "Rak toko",
+"cat": "toko",
+"kind": "mid",
+"size": 1.84,
+"model": "mini-market/shelf-boxes",
+"aliases": [
+"rak toko",
+"minimarket",
+"indomaret",
+"alfamart",
+"belanja bulanan"
+]
+},
+"kulkas_toko": {
+"label": "Kulkas minuman toko",
+"cat": "toko",
+"kind": "mid",
+"size": 2.185,
+"model": "mini-market/freezers-standing",
+"aliases": [
+"kulkas minuman",
+"freezer"
+]
+},
+"kasir": {
+"label": "Meja kasir",
+"cat": "toko",
+"kind": "mid",
+"size": 1.265,
+"model": "mini-market/cash-register",
+"aliases": [
+"kasir",
+"struk"
+]
+},
+"troli": {
+"label": "Troli belanja",
+"cat": "toko",
+"kind": "mid",
+"size": 1.15,
+"model": "mini-market/shopping-cart",
+"aliases": [
+"troli",
+"belanja"
+]
+},
+"keranjang": {
+"label": "Keranjang belanja",
+"cat": "toko",
+"kind": "small",
+"size": 0.345,
+"model": "mini-market/shopping-basket",
+"aliases": [
+"keranjang"
+]
+},
+"rak_buah": {
+"label": "Rak buah",
+"cat": "toko",
+"kind": "mid",
+"size": 1.15,
+"model": "mini-market/display-fruit",
+"aliases": [
+"buah",
+"pasar",
+"sayur"
+]
+},
+"rak_roti": {
+"label": "Rak roti",
+"cat": "toko",
+"kind": "mid",
+"size": 1.495,
+"model": "mini-market/display-bread",
+"aliases": [
+"toko roti",
+"bakery"
+]
+},
+"mesin_minuman": {
+"label": "Mesin minuman",
+"cat": "hiburan",
+"kind": "mid",
+"size": 2.185,
+"model": "mini-arcade/vending-machine",
+"aliases": [
+"mesin minuman",
+"vending"
+]
+},
+"mesin_arcade": {
+"label": "Mesin game arcade",
+"cat": "hiburan",
+"kind": "mid",
+"size": 2.185,
+"model": "mini-arcade/arcade-machine",
+"aliases": [
+"arcade",
+"timezone",
+"mesin game",
+"ding dong",
+"dingdong"
+]
+},
+"capit_boneka": {
+"label": "Mesin capit boneka",
+"cat": "hiburan",
+"kind": "mid",
+"size": 2.185,
+"model": "mini-arcade/claw-machine",
+"aliases": [
+"capit",
+"capit boneka"
+]
+},
+"mesin_judi": {
+"label": "Mesin slot",
+"cat": "hiburan",
+"kind": "mid",
+"size": 2.07,
+"model": "mini-arcade/gambling-machine",
+"aliases": [
+"slot",
+"judi",
+"judol",
+"gacha",
+"jackpot"
+]
+},
+"roda_hadiah": {
+"label": "Roda hadiah",
+"cat": "hiburan",
+"kind": "mid",
+"size": 2.3,
+"model": "mini-arcade/prize-wheel",
+"aliases": [
+"roda hadiah",
+"undian",
+"roda putar"
+]
+},
+"mesin_dance": {
+"label": "Mesin dance",
+"cat": "hiburan",
+"kind": "mid",
+"size": 2.185,
+"model": "mini-arcade/dance-machine",
+"aliases": [
+"dance",
+"joget"
+]
+},
+"pinball": {
+"label": "Pinball",
+"cat": "hiburan",
+"kind": "mid",
+"size": 1.61,
+"model": "mini-arcade/pinball",
+"aliases": [
+"pinball"
+]
+},
+"bola_basket": {
+"label": "Mesin basket",
+"cat": "hiburan",
+"kind": "mid",
+"size": 2.53,
+"model": "mini-arcade/basketball-game",
+"aliases": [
+"basket"
+]
+},
+"tong": {
+"label": "Tong",
+"cat": "toko",
+"kind": "mid",
+"size": 1.15,
+"model": "survival/barrel",
+"aliases": [
+"tong",
+"barel"
+]
+},
+"peti": {
+"label": "Peti harta",
+"cat": "lainnya",
+"kind": "mid",
+"size": 0.69,
+"model": "survival/chest",
+"aliases": [
+"peti",
+"harta karun",
+"harta"
+]
+},
+"kotak_kayu": {
+"label": "Kotak kayu",
+"cat": "lainnya",
+"kind": "mid",
+"size": 0.69,
+"model": "survival/box-large",
+"aliases": [
+"kotak kayu",
+"peti kayu"
+]
+},
+"ember": {
+"label": "Ember",
+"cat": "lainnya",
+"kind": "small",
+"size": 0.402,
+"model": "survival/bucket",
+"aliases": [
+"ember"
+]
+},
+"papan_arah": {
+"label": "Papan penunjuk",
+"cat": "toko",
+"kind": "mid",
+"size": 2.3,
+"model": "survival/signpost",
+"aliases": [
+"penunjuk arah",
+"plang",
+"papan penunjuk",
+"papan nama jalan"
+]
+},
+"tempat_sampah_besar": {
+"label": "Bak sampah",
+"cat": "toko",
+"kind": "mid",
+"size": 1.61,
+"model": "retro-urban/detail-dumpster-closed",
+"aliases": [
+"bak sampah",
+"tps"
+]
+},
+"palet": {
+"label": "Palet kayu",
+"cat": "toko",
+"kind": "mid",
+"size": 0.345,
+"model": "retro-urban/pallet",
+"aliases": [
+"palet"
+]
+},
+"pembatas_jalan": {
+"label": "Pembatas jalan",
+"cat": "toko",
+"kind": "mid",
+"size": 1.15,
+"model": "retro-urban/detail-barrier-type-a",
+"aliases": [
+"pembatas",
+"jalan rusak",
+"perbaikan jalan"
+]
+},
+"kerucut": {
+"label": "Kerucut lalu lintas",
+"cat": "toko",
+"kind": "small",
+"size": 0.69,
+"model": "car/cone",
+"aliases": [
+"kerucut",
+"cone",
+"polisi tidur"
+]
+},
+"pohon": {
+"label": "Pohon",
+"cat": "alam",
+"kind": "mid",
+"size": 6.325,
+"model": "nature/tree_oak",
+"aliases": [
+"pohon",
+"pohon rindang"
+]
+},
+"pohon_kelapa": {
+"label": "Pohon kelapa",
+"cat": "alam",
+"kind": "mid",
+"size": 8.05,
+"model": "nature/tree_palmTall",
+"aliases": [
+"pohon kelapa",
+"pantai",
+"kelapa"
+]
+},
+"pohon_cemara": {
+"label": "Pohon cemara",
+"cat": "alam",
+"kind": "mid",
+"size": 6.9,
+"model": "nature/tree_pineDefaultA",
+"aliases": [
+"cemara",
+"pinus",
+"hutan"
+]
+},
+"pohon_gugur": {
+"label": "Pohon musim gugur",
+"cat": "alam",
+"kind": "mid",
+"size": 5.75,
+"model": "survival/tree-autumn",
+"aliases": [
+"daun gugur",
+"musim gugur"
+]
+},
+"semak": {
+"label": "Semak",
+"cat": "alam",
+"kind": "mid",
+"size": 1.15,
+"model": "nature/plant_bushLarge",
+"aliases": [
+"semak",
+"belukar"
+]
+},
+"bunga": {
+"label": "Bunga",
+"cat": "alam",
+"kind": "small",
+"size": 0.575,
+"model": "nature/flower_redA",
+"aliases": [
+"bunga",
+"kembang",
+"taman bunga",
+"lavender",
+"mawar",
+"melati",
+"buket"
+]
+},
+"batu_besar": {
+"label": "Batu besar",
+"cat": "alam",
+"kind": "mid",
+"size": 1.84,
+"model": "nature/rock_largeA",
+"aliases": [
+"batu besar",
+"bebatuan",
+"bongkahan batu",
+"batu karang"
+]
+},
+"kayu_tumbang": {
+"label": "Batang kayu",
+"cat": "alam",
+"kind": "mid",
+"size": 0.575,
+"model": "survival/tree-log",
+"aliases": [
+"kayu",
+"batang kayu",
+"kayu bakar"
+]
+},
+"labu": {
+"label": "Labu",
+"cat": "alam",
+"kind": "small",
+"size": 0.517,
+"model": "graveyard/pumpkin",
+"aliases": [
+"labu"
+]
+},
+"tenda": {
+"label": "Tenda",
+"cat": "kemah",
+"kind": "big",
+"size": 2.3,
+"model": "survival/tent",
+"aliases": [
+"tenda",
+"kemah",
+"camping",
+"berkemah"
+],
+"fit": "len"
+},
+"api_unggun": {
+"label": "Api unggun",
+"cat": "kemah",
+"kind": "mid",
+"size": 0.69,
+"model": "survival/campfire-pit",
+"aliases": [
+"api unggun",
+"unggun",
+"bakar-bakaran"
+]
+},
+"kapak": {
+"label": "Kapak",
+"cat": "kemah",
+"kind": "small",
+"size": 0.805,
+"model": "survival/tool-axe",
+"aliases": [
+"kapak"
+]
+},
+"cangkul": {
+"label": "Cangkul",
+"cat": "kemah",
+"kind": "small",
+"size": 1.38,
+"model": "survival/tool-hoe",
+"aliases": [
+"cangkul",
+"mencangkul",
+"kebun"
+]
+},
+"sekop": {
+"label": "Sekop",
+"cat": "kemah",
+"kind": "small",
+"size": 1.265,
+"model": "survival/tool-shovel",
+"aliases": [
+"sekop",
+"menggali"
+]
+},
+"palu": {
+"label": "Palu",
+"cat": "kemah",
+"kind": "small",
+"size": 0.402,
+"model": "survival/tool-hammer",
+"aliases": [
+"palu",
+"bangun rumah"
+]
+},
+"meja_kerja": {
+"label": "Meja kerja tukang",
+"cat": "kemah",
+"kind": "mid",
+"size": 1.15,
+"model": "survival/workbench",
+"aliases": [
+"bengkel",
+"meja kerja",
+"tukang kayu"
+]
+},
+"kantong_tidur": {
+"label": "Kantong tidur",
+"cat": "kemah",
+"kind": "mid",
+"size": 0.345,
+"model": "survival/bedroll",
+"aliases": [
+"kantong tidur",
+"sleeping bag"
+]
+},
+"nisan": {
+"label": "Batu nisan",
+"cat": "horor",
+"kind": "mid",
+"size": 1.15,
+"model": "graveyard/gravestone-round",
+"aliases": [
+"nisan",
+"kuburan",
+"makam",
+"pemakaman"
+]
+},
+"nisan_salib": {
+"label": "Nisan salib",
+"cat": "horor",
+"kind": "mid",
+"size": 1.495,
+"model": "graveyard/gravestone-cross",
+"aliases": [
+"salib",
+"makam kristen"
+]
+},
+"peti_mati": {
+"label": "Peti mati",
+"cat": "horor",
+"kind": "mid",
+"size": 0.69,
+"model": "graveyard/coffin",
+"aliases": [
+"peti mati",
+"keranda",
+"jenazah"
+]
+},
+"lentera": {
+"label": "Lentera",
+"cat": "horor",
+"kind": "small",
+"size": 0.517,
+"model": "graveyard/lantern-candle",
+"aliases": [
+"lentera",
+"obor"
+]
+},
+"lilin": {
+"label": "Lilin",
+"cat": "horor",
+"kind": "small",
+"size": 0.287,
+"model": "graveyard/candle-multiple",
+"aliases": [
+"lilin"
+]
+},
+"labu_hantu": {
+"label": "Labu seram",
+"cat": "horor",
+"kind": "small",
+"size": 0.575,
+"model": "graveyard/pumpkin-carved",
+"aliases": [
+"labu seram",
+"halloween"
+]
+},
+"hantu": {
+"label": "Hantu",
+"cat": "horor",
+"kind": "animal",
+"size": 2.07,
+"model": "graveyard/character-ghost",
+"aliases": [
+"hantu",
+"pocong",
+"kuntilanak",
+"setan",
+"arwah"
+]
+},
+"zombie": {
+"label": "Zombie",
+"cat": "horor",
+"kind": "animal",
+"size": 2.07,
+"model": "graveyard/character-zombie",
+"aliases": [
+"zombie",
+"mayat hidup"
+]
+},
+"tengkorak": {
+"label": "Tengkorak berjalan",
+"cat": "horor",
+"kind": "animal",
+"size": 2.07,
+"model": "graveyard/character-skeleton",
+"aliases": [
+"tengkorak",
+"kerangka"
+]
+},
+"vampir": {
+"label": "Vampir",
+"cat": "horor",
+"kind": "animal",
+"size": 2.185,
+"model": "graveyard/character-vampire",
+"aliases": [
+"vampir",
+"drakula"
+]
+},
+"pagar_besi": {
+"label": "Pagar besi",
+"cat": "horor",
+"kind": "mid",
+"size": 1.84,
+"model": "graveyard/iron-fence",
+"aliases": [
+"pagar besi",
+"pagar kuburan"
+]
+},
+"pohon_mati": {
+"label": "Pohon kering",
+"cat": "horor",
+"kind": "mid",
+"size": 5.175,
+"model": "graveyard/pine-crooked",
+"aliases": [
+"pohon kering",
+"pohon mati",
+"angker"
+]
+},
+"jerami": {
+"label": "Jerami",
+"cat": "alam",
+"kind": "mid",
+"size": 0.92,
+"model": "graveyard/hay-bale",
+"aliases": [
+"jerami",
+"lumbung",
+"kandang"
+]
+}
+}
+}

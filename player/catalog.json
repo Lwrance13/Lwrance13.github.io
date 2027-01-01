@@ -1,0 +1,483 @@
+{
+ "characterPresets": {
+  "kakek": {
+   "label": "Kakek",
+   "look": {
+    "skin": "#d9955c",
+    "hair": "uban",
+    "hairColor": "#f1ede6",
+    "shirt": "#d7a1a8",
+    "motif": "batik",
+    "pants": "#2f3a55",
+    "shoes": "#3a2a20",
+    "glasses": true,
+    "mustache": false,
+    "age": "lansia"
+   },
+   "voice": {
+    "type": "bank",
+    "bank": "kakek",
+    "instruct": "male, elderly, low pitch",
+    "seed": 1101
+   }
+  },
+  "nenek": {
+   "label": "Nenek",
+   "look": {
+    "skin": "#e0a06a",
+    "hair": "sanggul",
+    "hairColor": "#e8e4dc",
+    "shirt": "#7f9f6e",
+    "motif": "bunga",
+    "pants": "#5b3b2e",
+    "shoes": "#3a2a20",
+    "glasses": true,
+    "age": "lansia",
+    "skirt": true
+   },
+   "voice": {
+    "type": "bank",
+    "bank": "nenek",
+    "instruct": "female, elderly, moderate pitch",
+    "seed": 1202
+   }
+  },
+  "ayah": {
+   "label": "Ayah",
+   "look": {
+    "skin": "#cf8a52",
+    "hair": "pendek",
+    "hairColor": "#1f1712",
+    "shirt": "#4a78b8",
+    "motif": "polos",
+    "pants": "#2b2f3a",
+    "shoes": "#1c1c1c",
+    "mustache": true,
+    "age": "dewasa"
+   },
+   "voice": {
+    "type": "bank",
+    "bank": "pria_dewasa",
+    "instruct": "male, middle-aged, low pitch",
+    "seed": 1303
+   }
+  },
+  "ibu": {
+   "label": "Ibu",
+   "look": {
+    "skin": "#e3a774",
+    "hair": "hijab",
+    "hairColor": "#b5485d",
+    "shirt": "#f0c75e",
+    "motif": "polos",
+    "pants": "#6b4a8a",
+    "shoes": "#3a2a20",
+    "age": "dewasa",
+    "skirt": true
+   },
+   "voice": {
+    "type": "bank",
+    "bank": "ibu",
+    "instruct": "female, middle-aged, moderate pitch",
+    "seed": 1404
+   }
+  },
+  "anak_laki": {
+   "label": "Anak laki-laki",
+   "look": {
+    "skin": "#d9955c",
+    "hair": "jabrik",
+    "hairColor": "#1c120c",
+    "shirt": "#3d8fb0",
+    "motif": "polos",
+    "pants": "#28324f",
+    "shoes": "#f5f5f5",
+    "age": "anak"
+   },
+   "voice": {
+    "type": "bank",
+    "bank": "anak_laki",
+    "instruct": "male, child, high pitch",
+    "seed": 1505
+   }
+  },
+  "anak_perempuan": {
+   "label": "Anak perempuan",
+   "look": {
+    "skin": "#e8b083",
+    "hair": "kuncir",
+    "hairColor": "#2a1a12",
+    "shirt": "#f28aa0",
+    "motif": "polkadot",
+    "pants": "#4b6bb5",
+    "shoes": "#ffffff",
+    "age": "anak",
+    "skirt": true
+   },
+   "voice": {
+    "type": "bank",
+    "bank": "anak_perempuan",
+    "instruct": "female, child, high pitch",
+    "seed": 1606
+   }
+  },
+  "remaja_laki": {
+   "label": "Remaja laki-laki",
+   "look": {
+    "skin": "#c98550",
+    "hair": "pendek",
+    "hairColor": "#1a120d",
+    "shirt": "#e2e2e2",
+    "motif": "garis",
+    "pants": "#3b4a6b",
+    "shoes": "#222222",
+    "age": "remaja"
+   },
+   "voice": {
+    "type": "bank",
+    "bank": "remaja_laki",
+    "instruct": "male, teenager, moderate pitch",
+    "seed": 1707
+   }
+  },
+  "remaja_perempuan": {
+   "label": "Remaja perempuan",
+   "look": {
+    "skin": "#e5ad7c",
+    "hair": "panjang",
+    "hairColor": "#2b1b14",
+    "shirt": "#9b7fd1",
+    "motif": "polos",
+    "pants": "#36405e",
+    "shoes": "#f0f0f0",
+    "age": "remaja"
+   },
+   "voice": {
+    "type": "bank",
+    "bank": "remaja_perempuan",
+    "instruct": "female, teenager, high pitch",
+    "seed": 1808
+   }
+  },
+  "pak_guru": {
+   "label": "Pak Guru",
+   "look": {
+    "skin": "#c98550",
+    "hair": "peci",
+    "hairColor": "#151515",
+    "shirt": "#f2f2f2",
+    "motif": "polos",
+    "pants": "#3a3a3a",
+    "shoes": "#1a1a1a",
+    "glasses": true,
+    "mustache": true,
+    "age": "dewasa"
+   },
+   "voice": {
+    "type": "bank",
+    "bank": "pria_dewasa_2",
+    "instruct": "male, middle-aged, moderate pitch",
+    "seed": 1909
+   }
+  },
+  "bu_guru": {
+   "label": "Bu Guru",
+   "look": {
+    "skin": "#e3a774",
+    "hair": "hijab",
+    "hairColor": "#3f7f8c",
+    "shirt": "#f2f2f2",
+    "motif": "polos",
+    "pants": "#3a3a3a",
+    "shoes": "#1a1a1a",
+    "glasses": true,
+    "age": "dewasa",
+    "skirt": true
+   },
+   "voice": {
+    "type": "bank",
+    "bank": "wanita_muda_2",
+    "instruct": "female, middle-aged, high pitch",
+    "seed": 2010
+   }
+  },
+  "teman": {
+   "label": "Teman (topi)",
+   "look": {
+    "skin": "#b8774a",
+    "hair": "topi",
+    "hairColor": "#d1453b",
+    "shirt": "#2f9e6f",
+    "motif": "polos",
+    "pants": "#2c2c38",
+    "shoes": "#d1453b",
+    "age": "remaja"
+   },
+   "voice": {
+    "type": "bank",
+    "bank": "pria_muda",
+    "instruct": "male, young adult, moderate pitch",
+    "seed": 2111
+   }
+  }
+ },
+ "hairStyles": {
+  "pendek": "Pendek",
+  "jabrik": "Jabrik/keriting",
+  "panjang": "Panjang",
+  "kuncir": "Kuncir",
+  "sanggul": "Sanggul",
+  "uban": "Uban mengembang",
+  "botak": "Botak",
+  "hijab": "Hijab",
+  "peci": "Peci",
+  "topi": "Topi"
+ },
+ "outers": {"": "(tanpa)", "hoodie": "Hoodie", "jaket": "Jaket bomber", "jaket_kulit": "Jaket kulit", "jas": "Jas / blazer", "rompi": "Rompi", "kemeja_luar": "Kemeja flanel terbuka"},
+ "hats": {"": "(tanpa)", "cap": "Topi baseball", "cap_balik": "Topi dibalik", "beanie": "Kupluk", "bucket": "Bucket hat"},
+ "accessories": {"kacamata_hitam": "Kacamata hitam", "headphone": "Headphone", "kalung": "Kalung", "ransel": "Tas ransel", "jam": "Jam tangan", "dasi": "Dasi"},
+ "motifs": {
+  "polos": "Polos",
+  "batik": "Batik",
+  "bunga": "Bunga",
+  "garis": "Garis",
+  "polkadot": "Polkadot",
+  "kotak": "Kotak-kotak"
+ },
+ "ages": {
+  "anak": "Anak",
+  "remaja": "Remaja",
+  "dewasa": "Dewasa",
+  "lansia": "Lansia"
+ },
+ "locations": {
+  "ruang_makan": "Ruang makan (meja + teh)",
+  "ruang_tamu": "Ruang tamu (sofa)",
+  "dapur": "Dapur",
+  "kamar": "Kamar tidur",
+  "kelas": "Ruang kelas",
+  "halaman_sekolah": "Halaman sekolah (tiang bendera)",
+  "lapangan": "Lapangan sepak bola",
+  "teras": "Teras / halaman rumah",
+  "jalan": "Jalan kampung",
+  "warung": "Warung",
+  "taman": "Taman",
+  "pantai": "Pantai",
+  "rumah_sakit": "Rumah sakit / klinik",
+  "kamar_mandi": "Kamar mandi (bak mandi + toilet)",
+  "kafe": "Kafe / kedai kopi",
+  "kota": "Kota besar (gedung tinggi, zebra cross)",
+  "pasar": "Pasar tradisional",
+  "kantor": "Kantor",
+  "stasiun": "Stasiun kereta",
+  "desa": "Desa / sawah",
+  "hutan": "Hutan",
+  "perpustakaan": "Perpustakaan",
+  "studio": "Latar polos"
+ },
+ "emotions": {
+  "normal": "Biasa",
+  "senang": "Senang",
+  "tertawa": "Tertawa",
+  "sedih": "Sedih",
+  "marah": "Marah",
+  "kaget": "Kaget",
+  "bingung": "Bingung",
+  "takut": "Takut",
+  "malu": "Malu",
+  "curiga": "Curiga (melirik)",
+  "bangga": "Bangga / sombong",
+  "tidur": "Tidur / mata terpejam"
+ },
+ "actions": {
+  "bicara": "Bicara (gerak tangan)",
+  "diam": "Diam",
+  "lambai": "Melambai",
+  "angguk": "Mengangguk",
+  "geleng": "Menggeleng",
+  "tunjuk": "Menunjuk",
+  "pikir": "Berpikir",
+  "kaget": "Terkejut (lompat)",
+  "sedih": "Menunduk sedih",
+  "nangis": "Menangis (tutup muka)",
+  "tertawa": "Tertawa",
+  "marah": "Marah (kacak pinggang)",
+  "sorak": "Bersorak (tangan ke atas)",
+  "tepuk": "Tepuk tangan",
+  "joget": "Joget",
+  "lompat": "Melompat senang",
+  "tendang": "Menendang bola",
+  "lari": "Berlari pindah tempat",
+  "jatuh": "Jatuh terduduk",
+  "masuk": "Berjalan masuk",
+  "keluar": "Berjalan keluar",
+  "jalan": "Berjalan pindah tempat",
+  "jelaskan": "Menjelaskan (dua tangan)",
+  "hitung": "Menghitung dengan jari",
+  "dada": "Tangan di dada",
+  "peluk": "Peluk (jalan ke lawan lalu memeluk)",
+  "angkat_bahu": "Angkat bahu",
+  "garuk": "Garuk kepala",
+  "silang": "Silang tangan",
+  "tepuk_jidat": "Tepuk jidat",
+  "pinggang": "Kacak pinggang",
+  "telepon": "Menelepon (HP di telinga)",
+  "intip": "Mengintip / celingukan",
+  "cek_jam": "Melihat jam tangan",
+  "tatap": "Menatap / menoleh",
+  "makan": "Makan",
+  "minum": "Minum",
+  "baca": "Membaca",
+  "ketik": "Mengetik / main HP",
+  "tulis": "Menulis / mencatat",
+  "ketuk": "Mengetuk pintu",
+  "teriak": "Berteriak",
+  "bisik": "Berbisik",
+  "menguap": "Menguap / ngantuk",
+  "gigil": "Menggigil",
+  "jongkok": "Jongkok / bersembunyi",
+  "salaman": "Bersalaman",
+  "lempar": "Melempar",
+  "angkat": "Mengangkat",
+  "dorong": "Mendorong / menarik",
+  "doa": "Berdoa",
+  "foto": "Memotret / selfie",
+  "endus": "Mencium bau",
+  "cari": "Mencari",
+  "kasih": "Memberikan",
+  "masak": "Memasak / mengaduk",
+  "tutup_telinga": "Menutup telinga",
+  "tekan": "Menekan tombol / saklar",
+  "pukul": "Memukul",
+  "sapu": "Menyapu / bersih-bersih",
+  "pungut": "Memungut / mengambil"
+ },
+ "beatTypes": {
+  "judul": "Judul besar",
+  "poin": "Poin + ikon",
+  "angka": "Angka besar",
+  "daftar": "Daftar",
+  "kutipan": "Kutipan",
+  "banding": "Perbandingan A vs B",
+  "produk": "Tampilkan produk/web (mockup HP/browser)",
+  "fitur": "Fitur/keunggulan (kartu)",
+  "harga": "Harga/penawaran",
+  "testimoni": "Testimoni pelanggan",
+  "cta": "Ajakan (tombol + link)",
+  "galeri": "Galeri 2-4 gambar sekaligus"
+ },
+ "sfxStyles": {
+  "auto": "Otomatis (ikut gaya & isi video)",
+  "editorial": "Editorial: hentakan & whip tegas",
+  "ui": "Aplikasi: klik, swipe, notifikasi",
+  "lembut": "Lembut: petikan & kilau halus",
+  "lucu": "Lucu: boing, bloop, tepukan",
+  "tegang": "Tegang: riser & dentuman rendah",
+  "mati": "Tanpa efek suara"
+ },
+ "themes2d": {
+  "krem": "Krem hangat",
+  "malam": "Biru malam",
+  "cerah": "Cerah gradien",
+  "kertas": "Kertas catatan"
+ },
+ "captionStyles": {
+  "tiktok": "TikTok (putih tebal)",
+  "kuning": "Kuning tebal",
+  "kotak": "Kotak gelap",
+  "komik": "Komik kapital (kata kunci kuning)",
+  "kata": "Satu kata besar per ketukan",
+  "none": "Tanpa subtitle"
+ },
+ "musicMoods": {
+  "auto": "Otomatis (ikut suasana adegan)",
+  "lucu": "Lucu / komedi",
+  "ceria": "Ceria",
+  "sedih": "Sedih / haru",
+  "tegang": "Tegang / misteri",
+  "epik": "Epik / olahraga",
+  "santai": "Santai",
+  "romantis": "Romantis",
+  "none": "Tanpa musik"
+ },
+ "voiceBank": {
+  "pria_muda": "Pria muda (santai)",
+  "pria_muda_2": "Pria muda (santai) 2",
+  "pria_muda_3": "Pria muda (santai) 3",
+  "pria_dewasa": "Pria dewasa / bapak",
+  "pria_dewasa_2": "Pria dewasa / bapak 2",
+  "remaja_laki": "Remaja laki-laki",
+  "remaja_laki_2": "Remaja laki-laki 2",
+  "wanita_muda": "Wanita muda",
+  "wanita_muda_2": "Wanita muda 2",
+  "remaja_perempuan": "Remaja perempuan",
+  "anak_laki": "Anak laki-laki",
+  "anak_laki_2": "Anak laki-laki 2",
+  "anak_perempuan": "Anak perempuan",
+  "anak_perempuan_2": "Anak perempuan 2",
+  "kakek": "Kakek",
+  "nenek": "Nenek",
+  "ibu": "Ibu",
+  "narator_wanita": "Narator wanita",
+  "pria_tenang": "Pria tenang (narator)",
+  "putra": "Putra (narator pria, jernih)",
+  "bunty": "Bunty (narator pria, punchy)",
+  "mark": "Mark (pria, natural)",
+  "fikry": "Fikry (pria, lembut)",
+  "jessica": "Jessica (wanita, ceria hangat)",
+  "juniper": "Juniper (wanita, tenang profesional)"
+ },
+ "props": {
+  "": "(tanpa properti)",
+  "hp": "HP (layar berisi teks)",
+  "uang": "Uang",
+  "amplop": "Amplop",
+  "buku": "Buku",
+  "kertas": "Kertas / surat", "kalender": "Kalender",
+  "es_krim": "Es krim",
+  "kopi": "Gelas kopi/teh",
+  "hadiah": "Kado",
+  "tas": "Tas",
+  "sapu": "Sapu",
+  "piala": "Piala",
+  "payung": "Payung"
+ },
+ "styles": {
+  "narasi": "Narasi orang pertama + dialog (seperti video viral)",
+  "dialog": "Full dialog antar tokoh"
+ },
+ "times": {
+  "siang": "Siang",
+  "pagi": "Pagi",
+  "sore": "Sore (senja)",
+  "malam": "Malam"
+ },
+ "sceneObjects": {
+  "motor": "Motor parkir",
+  "mobil": "Mobil",
+  "helikopter": "Helikopter",
+  "sepeda": "Sepeda",
+  "gerobak": "Gerobak jualan",
+  "lampu": "Lampu jalan"
+ },
+ "moves": {
+  "": "(tetap di tempat)",
+  "mendekat": "Berjalan mendekati lawan bicara",
+  "menjauh": "Mundur menjauh",
+  "ke_tengah": "Berjalan ke tengah",
+  "mondar_mandir": "Mondar-mandir",
+  "lari": "Lari menyeberang layar",
+  "kejar": "Mengejar lawan bicara",
+  "bareng": "Berjalan bersama (semua tokoh)"
+ },
+ "uiInserts": {
+  "": "(tanpa layar HP)",
+  "telepon": "📞 Panggilan masuk",
+  "chat": "💬 Chat masuk",
+  "notif": "🔔 Notifikasi layar kunci"
+ },
+ "videoKinds2d": {
+  "explainer": "Explainer / edukasi",
+  "promo": "Promosi produk / web / jasa"
+ }
+}

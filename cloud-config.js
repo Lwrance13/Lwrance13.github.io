@@ -1,0 +1,1 @@
+self.CLOUD = { url: "https://wbnyaexsyfhiwgbqvggq.supabase.co", anon: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndibnlhZXhzeWZoaXdnYnF2Z2dxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTg2MzE0MzQsImV4cCI6MjExNDIwNzQzNH0.P2ikNiWj_HIEFb9St_r9EzIM7XOVFLsBmFyeMV32iSk", version: "2510ca1-1798829412" };

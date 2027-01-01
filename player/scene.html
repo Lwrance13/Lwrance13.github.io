@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Player</title>
+<style>
+  @font-face { font-family: "Anton"; src: url("/player/fonts/Anton-Regular.ttf") format("truetype"); font-weight: 100 900; }
+  @font-face { font-family: "Montserrat ExtraBold"; src: url("/player/fonts/Montserrat-ExtraBold.ttf") format("truetype"); font-weight: 100 900; }
+  @font-face { font-family: "Bangers"; src: url("/player/fonts/Bangers-Regular.ttf") format("truetype"); font-weight: 100 900; }
+  @font-face { font-family: "Archivo Black"; src: url("/player/fonts/ArchivoBlack-Regular.ttf") format("truetype"); font-weight: 100 900; }
+  #err { position: fixed; inset: 0; color: #fff; background: #300; font: 28px sans-serif; padding: 40px; white-space: pre-wrap; display: none; z-index: 9; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "/vendor/three/build/three.module.js", "three/addons/": "/vendor/three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<div id="err"></div>
+<script type="module" src="/player/main.js"></script>
+</body>
+</html>

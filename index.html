@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0b14">
+<link rel="icon" type="image/svg+xml" href="/web/favicon.svg">
+<title>MYA Motion · Studio video AI</title>
+<meta name="description" content="MYA Motion: studio video AI berbahasa Indonesia. Cerita animasi 3D, motion graphic, promosi produk, dan dubbing Indonesia dalam satu klik.">
+<link rel="preload" href="/web/fonts/jakarta-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/web/style.css">
+<link rel="stylesheet" href="/web/tagpicker.css">
+<link rel="stylesheet" href="/cloud.css">
+</head>
+<body>
+<div class="bg-glow" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="mtop"><div class="brand"><span class="logo" aria-hidden="true"><svg viewBox="0 0 32 32"><defs><linearGradient id="lg-m" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset=".55" stop-color="#ec4899"/><stop offset="1" stop-color="#f97316"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#lg-m)"/><path d="M12 9.5v13l11-6.5z" fill="#fff"/></svg></span><span class="brand-txt"><span>MYA <b>Motion</b></span></span></div></header>
+<aside class="side" id="side">
+  <div class="brand side-brand"><span class="logo" aria-hidden="true"><svg viewBox="0 0 32 32"><defs><linearGradient id="lg-s" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset=".55" stop-color="#ec4899"/><stop offset="1" stop-color="#f97316"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#lg-s)"/><path d="M12 9.5v13l11-6.5z" fill="#fff"/></svg></span><span class="brand-txt"><span>MYA <b>Motion</b></span><small>Cerita, suara &amp; gerak dalam satu klik</small></span></div>
+  <nav class="side-nav" id="top-right" hidden>
+    <span class="side-label">Menu</span>
+    <button class="nav-item" id="btn-home" data-nav="home"><i>🏠</i><span data-m="Beranda">Beranda</span></button>
+    <button class="nav-item" id="nav-new-3d"><i>🎬</i><span data-m="Cerita 3D">Buat cerita 3D</span></button>
+    <button class="nav-item" id="nav-new-2d"><i>✦</i><span data-m="Motion 2D">Buat motion graphic</span></button>
+    <a class="nav-item" href="https://lwrance13.github.io/myavoice/voice/" target="_blank" rel="noopener"><i>🎙</i><span data-m="Voice">MYA Voice</span><em>↗</em></a>
+    <button class="nav-item" id="btn-users" data-nav="users" hidden><i>👥</i><span data-m="Admin">Pengguna</span></button>
+    <div class="side-foot">
+      <div class="quota-card"><div class="quota-top"><span>🔊 Kuota suara hari ini</span></div><span class="quota" id="quota" title="Kuota suara harian (bersama MYA Voice)"></span><div class="qbar"><div id="quota-bar"></div></div></div>
+      <div class="me-card"><span class="avatar" id="me-avatar">?</span><span class="me-txt"><b id="me-name"></b><small id="me-mail"></small></span>
+        <button class="nav-item out" id="btn-logout" title="Keluar"><i>↪</i><span data-m="Keluar">Keluar</span></button></div>
+    </div>
+  </nav>
+</aside>
+
+<main id="view-login" class="view login-view" hidden>
+  <section class="hero">
+    <span class="pill">✨ MYA Motion · studio video AI Indonesia</span>
+    <h1 class="hero-title">Dari ide jadi <span class="grad">video viral</span> dalam hitungan menit</h1>
+    <p class="hero-sub">Cerita animasi 3D ala TikTok, motion graphic explainer, dan video promosi produk. AI menulis naskah, mengisi suara dubbing Indonesia, menggerakkan tokoh, lalu merender MP4 siap unggah.</p>
+    <ul class="hero-feats">
+      <li><b>🎬</b><span>Animasi 3D blocky</span></li>
+      <li><b>📣</b><span>Promosi produk &amp; web</span></li>
+      <li><b>🎙</b><span>Dubbing Indonesia natural</span></li>
+    </ul>
+  </section>
+  <form class="card login" id="login-form">
+    <h1>Masuk</h1>
+    <p class="muted">Pakai akun <b>MYA Voice</b> yang sama. Satu akun untuk MYA Motion dan MYA Voice.</p>
+    <label>Email <input type="email" name="email" required autocomplete="username"></label>
+    <label>Password <input type="password" name="password" required autocomplete="current-password"></label>
+    <button class="primary" type="submit">Masuk</button>
+    <p class="err" id="login-err"></p>
+  </form>
+</main>
+
+<main id="view-users" class="view" hidden>
+  <div class="list-head"><h1>Pengguna</h1><span class="muted small">Akun baru dari pendaftaran menunggu di sini sampai disetujui.</span></div>
+  <div id="users-box"></div>
+</main>
+
+<main id="view-list" class="view" hidden>
+  <div class="list-head">
+    <div>
+      <h1 id="hello">Halo 👋</h1>
+      <p class="muted">Mau bikin video apa hari ini?</p>
+    </div>
+  </div>
+  <div class="stats" id="stats"></div>
+  <div class="create-row">
+    <button class="create-tile t3d" id="new-3d"><span class="ct-ico">🎬</span><span class="ct-txt"><b>Cerita animasi 3D</b><small>Tokoh blocky, dialog, dubbing, gaya TikTok/Shorts</small></span><span class="ct-plus">＋</span></button>
+    <button class="create-tile t2d" id="new-2d"><span class="ct-ico">✦</span><span class="ct-txt"><b>Motion graphic 2D</b><small>Explainer atau promosi produk, web &amp; jasa</small></span><span class="ct-plus">＋</span></button>
+    <button class="create-tile timp" id="new-import"><span class="ct-ico">⇪</span><span class="ct-txt"><b>Impor naskah</b><small>JSON dari Claude.ai (skill MYA Motion) atau file .json</small></span><span class="ct-plus">＋</span></button>
+  </div>
+  <dialog id="import-dlg" class="dlg">
+    <form method="dialog" class="dlg-card">
+      <h3>⇪ Impor naskah</h3>
+      <p class="muted">Tempel JSON naskah dari Claude.ai (skill <b>MYA Motion</b>) atau pilih file <code>.json</code>. Naskah diproses dengan aturan studio yang sama seperti naskah buatan AI web ini, lalu bisa langsung dirender.</p>
+      <p class="muted small" id="import-skill" hidden>Belum punya skill-nya? <a href="#" id="import-skill-dl">⬇ Unduh skill MYA Motion untuk Claude.ai</a>
+        (claude.ai → Settings → Capabilities → Skills → Upload skill).</p>
+      <textarea id="import-text" rows="10" placeholder='{"title": "...", "characters": [...], "scenes": [...]}'></textarea>
+      <div class="dlg-row">
+        <label class="btn secondary file-btn">📄 Pilih file .json<input type="file" id="import-file" accept=".json,application/json,text/plain" hidden></label>
+        <span class="spacer"></span>
+        <button value="cancel" class="ghost">Batal</button>
+        <button id="import-go" value="default">Impor</button>
+      </div>
+    </form>
+  </dialog>
+  <div class="proj-head">
+    <h2 class="section-title">Proyek kamu</h2>
+    <div class="proj-tools">
+      <div class="seg" id="proj-filter"><button data-f="all" class="on">Semua</button><button data-f="3d">3D</button><button data-f="2d">2D</button><button data-f="video">Video siap</button></div>
+      <input id="proj-search" type="search" placeholder="🔍 Cari judul…">
+    </div>
+  </div>
+  <div id="projects" class="grid"></div>
+</main>
+
+<main id="view-editor" class="view editor" hidden>
+  <nav class="steps" id="steps" aria-label="Langkah kerja">
+    <button class="back" id="ed-back">← Beranda</button>
+    <span class="side-label">Langkah</span>
+    <button data-step="ide"><i>💡</i><span><b>Ide</b><small>Ngobrol cari ide</small></span><em></em></button>
+    <button data-step="vo" id="stepbtn-vo"><i>🎙</i><span><b>Voice over</b><small>Unggah suara duluan</small></span><em></em></button>
+    <button data-step="ai"><i>✨</i><span><b>Buat dengan AI</b><small id="step-ai-hint">Naskah otomatis</small></span><em></em></button>
+    <button data-step="story"><i>🎬</i><span><b id="step-story-name">Adegan</b><small id="step-story-hint">Sunting isi video</small></span><em></em></button>
+    <button data-step="chars" id="tabbtn-chars"><i>🎭</i><span><b>Tokoh</b><small>Tampilan &amp; suara</small></span><em></em></button>
+    <button data-step="settings"><i>⚙️</i><span><b>Pengaturan</b><small>Format, musik, gaya</small></span><em></em></button>
+    <p class="muted small steps-tip">Alur: Ide → AI → periksa adegan → 🔊 Siapkan suara → 🎬 Render.</p>
+  </nav>
+  <section class="edit-col">
+    <div class="title-row">
+      <input id="p-title" class="title-input" maxlength="80" placeholder="Judul video">
+      <span class="badge" id="p-mode"></span>
+      <span class="save-state" id="save-state"></span>
+    </div>
+    <div class="step" id="step-ide" hidden>
+      <details class="card ai-box idea-box" id="idea-box" open>
+        <summary>💡 Asisten Ide <span class="muted small">(ngobrol untuk cari ide cerita)</span></summary>
+        <div id="idea-chat" class="idea-chat"></div>
+        <div id="idea-chips" class="idea-chips"></div>
+        <div class="idea-send-row">
+          <textarea id="idea-input" rows="2" maxlength="1500" placeholder="Contoh: kasih ide cerita lucu soal anak kos dan ojol, 1 menit"></textarea>
+          <button class="primary" id="idea-send">Kirim</button>
+        </div>
+        <p class="muted small">Memakai model di "Buatkan cerita dengan AI". Ide yang cocok bisa langsung dipakai atau langsung dibuat jadi cerita. <button class="link" id="idea-clear">Mulai obrolan baru</button></p>
+      </details>
+    </div>
+    <div class="step" id="step-vo" hidden>
+      <details class="card ai-box vo-box" id="vo-box" open>
+        <summary>🎙 Voice over duluan <span class="muted small">(hasil paling natural)</span></summary>
+        <p class="muted small">Alur seperti kreator TikTok: tulis naskah → jadikan suara di <a href="https://lwrance13.github.io/myavoice/voice/" target="_blank" rel="noopener">MYA Voice</a> (atau ElevenLabs / rekam sendiri) → unggah di sini. Suara tidak diubah sama sekali; animasi, adegan, caption per kata dan efek suara disusun mengikuti waktu VO.</p>
+        <div id="vo-state"></div>
+        <div class="row wrap">
+          <label class="btn secondary file-btn">📁 Pilih file VO<input type="file" id="vo-file" accept="audio/*,video/*,.mp3,.wav,.m4a,.ogg,.webm,.mp4" hidden></label>
+          <button class="secondary" id="vo-rec">🎤 Rekam</button>
+          <label class="chip"><input type="checkbox" id="vo-auto" checked> AI langsung atur adegan</label>
+        </div>
+        <label>Model AI sutradara <select id="vo-model"></select></label>
+        <label>Gaya video <select id="vo-vstyle" class="vstyle-select"></select></label>
+        <div class="pack-grid" id="vo-packs"></div>
+        <div class="vstyle-info" id="vo-vstyle-info"></div>
+        <div class="ref-box">
+          <div class="row wrap">
+            <label class="btn secondary file-btn">🖼 Gambar referensi<input type="file" class="ref-file" accept="image/*" multiple hidden></label>
+            <span class="muted small">Opsional, maks 3: screenshot video yang tampilannya kamu suka. AI melihatnya lalu meniru tempat, waktu, suasana, ciri tokoh, benda, dan warnanya.</span>
+          </div>
+          <div class="ref-list media-list"></div>
+        </div>
+        <label>Arahan visual (opsional) <input id="vo-style" maxlength="300" placeholder="mis. banyak lokasi, lucu, tokoh utama anak SMA, ada motor &amp; HP"></label>
+        <p class="muted small" id="vo-msg">MP3/WAV/M4A/rekaman video, maks 4 menit.</p>
+      </details>
+    </div>
+    <div class="step" id="step-ai" hidden>
+      <details class="card ai-box" id="ai-box" open>
+        <summary>✨ Buatkan cerita dengan AI</summary>
+        <div id="kind-row" class="row wrap" hidden>
+          <label>Jenis video <select id="ai-kind"><option value="explainer">📚 Explainer / edukasi</option><option value="promo">📣 Promosi produk / web / jasa</option></select></label>
+        </div>
+        <div id="promo-box" class="promo-box" hidden>
+          <label>✍️ Mau promosi apa? Ceritakan bebas, AI yang meracik naskah, urutan, dan semuanya
+            <textarea id="pr-brief" rows="4" maxlength="1500" placeholder="Contoh: Promosikan web kasir online saya KasirKu untuk pemilik warung. Tonjolkan bisa dipakai di HP, laporan otomatis, dan gratis 30 hari. Nada santai dan meyakinkan."></textarea></label>
+          <div class="row wrap web-row">
+            <label class="grow">🔗 Link web / produk (opsional) <input id="pr-link" maxlength="200" placeholder="mis. tokoku.com"></label>
+            <button class="secondary" id="pr-scan" type="button" title="AI membuka web ini, menelusuri halamannya, membaca fiturnya, dan memotret tiap fitur untuk dipromosikan">🌐 Buka &amp; pelajari web</button>
+          </div>
+          <details class="promo-detail login-box" id="pr-login-box">
+            <summary>🔐 Login ke produk (opsional): AI masuk ke aplikasimu dan mempelajari fitur di dalamnya</summary>
+            <p class="muted small">Isi akun untuk login di web produk itu sendiri (email/username + password), lalu tekan <b>🌐 Buka &amp; pelajari web</b>. Setelah masuk, AI menelusuri menu aplikasi (dashboard, fitur, laporan…), memotret tiap layar, dan memahami isinya untuk naskah promosi.</p>
+            <div class="row wrap">
+              <label class="grow">Email / username <input id="pr-user" autocomplete="off" maxlength="120" placeholder="mis. demo@tokoku.com"></label>
+              <label class="grow">Password <input id="pr-pass" type="password" autocomplete="new-password" maxlength="120"></label>
+            </div>
+            <label>Alamat halaman login (opsional, bila AI tidak menemukannya) <input id="pr-login-url" maxlength="300" placeholder="mis. tokoku.com/login"></label>
+            <p class="muted small">🔒 Email &amp; password dienkripsi di browser ini, hanya dibuka di server MYA Motion saat login, <b>tidak disimpan</b> di proyek, dan <b>tidak dikirim ke model AI</b>. AI hanya membuka menu (tidak menekan tombol, tidak membuka logout/hapus/pembayaran/keamanan). Sebaiknya pakai <b>akun demo/uji</b>, bukan akun Gmail pribadi. Tombol "Masuk dengan Google" dicoba, tetapi Google sering memblokir browser otomatis dan meminta verifikasi 2 langkah; login email + password milik web itu lebih andal. OTP/captcha tidak didukung.</p>
+          </details>
+          <div id="pr-web" class="web-found muted small"></div>
+          <div class="row wrap media-row">
+            <label class="btn secondary file-btn">🏷 Logo<input type="file" id="pr-logo" accept="image/*" hidden></label>
+            <label class="btn secondary file-btn">🖼 Foto / screenshot produk<input type="file" id="pr-pics" accept="image/*" multiple hidden></label>
+            <span class="muted small">Maks 16 (bisa pilih banyak sekaligus). AI melihat isi tiap gambar; gambar utama tampil di mockup HP/browser, sisanya di galeri 2-4 gambar sekaligus.</span>
+          </div>
+          <div id="pr-media" class="media-list"></div>
+          <details class="promo-detail">
+            <summary>Detail manual (opsional, kalau mau mengunci fakta tertentu)</summary>
+            <p class="muted small">AI hanya memakai fakta, harga, dan testimoni dari prompt, form ini, web produk, dan isi gambar (tidak mengarang).</p>
+            <div class="row wrap">
+              <label>Nama produk / brand <input id="pr-nama" maxlength="60" placeholder="mis. TokoKu"></label>
+              <label>Ajakan <input id="pr-ajak" maxlength="60" placeholder="mis. Coba gratis 7 hari"></label>
+            </div>
+            <label>Apa itu? <input id="pr-apa" maxlength="300" placeholder="mis. aplikasi kasir online untuk warung dan UMKM"></label>
+            <label>Untuk siapa? <input id="pr-untuk" maxlength="160" placeholder="mis. pemilik warung yang masih catat manual"></label>
+            <label>Keunggulan / fitur <textarea id="pr-unggul" rows="3" maxlength="500" placeholder="Catat penjualan dari HP&#10;Laporan otomatis tiap hari"></textarea></label>
+            <label>Harga / promo <input id="pr-harga" maxlength="120" placeholder="mis. Rp49.000/bulan, dari Rp99.000"></label>
+            <label>Testimoni / bukti nyata <input id="pr-bukti" maxlength="300" placeholder='mis. "Sekarang tutup buku cuma 5 menit" - Bu Ani, warung sembako'></label>
+          </details>
+        </div>
+        <label>Ide / topik <textarea id="ai-idea" rows="3" placeholder="Contoh: kakek mengajari cucu arti sabar lewat menanam pohon"></textarea></label>
+        <div class="row wrap">
+          <label>Durasi
+            <select id="ai-seconds"><option value="30">±30 detik</option><option value="60" selected>±1 menit</option><option value="90">±1,5 menit</option><option value="120">±2 menit</option><option value="180">±3 menit</option></select>
+          </label>
+          <label>Gaya <select id="ai-story-style"><option value="narasi" selected>Narasi orang pertama + dialog</option><option value="kota">"Di kota ini…" (aturan kota, format viral)</option><option value="dialog">Full dialog</option></select></label>
+          <label>Model AI <select id="ai-model"></select></label>
+        </div>
+        <label>Gaya (opsional) <input id="ai-style" placeholder="lucu, sedih, plot twist, edukatif..."></label>
+        <label>Gaya video <span class="muted small">(gaya animasi dari skill + 133 gaya kanal top)</span> <select id="ai-vstyle" class="vstyle-select"></select></label>
+        <div class="pack-grid" id="ai-packs"></div>
+        <div class="vstyle-info" id="ai-vstyle-info"></div>
+        <div class="ref-box">
+          <div class="row wrap">
+            <label class="btn secondary file-btn">🖼 Gambar referensi<input type="file" class="ref-file" accept="image/*" multiple hidden></label>
+            <span class="muted small">Opsional, maks 3: screenshot video yang tampilannya kamu suka. AI melihatnya lalu meniru tempat, waktu, suasana, ciri tokoh, benda, dan warnanya.</span>
+          </div>
+          <div class="ref-list media-list"></div>
+        </div>
+        <div class="dub-box" id="dub-box">
+          <label>🎙 Suara narator <select id="dub-narrator"></select></label>
+          <div id="dub-pool-wrap">
+            <span class="muted small">Suara tokoh: centang suara yang mau dipakai. Tokoh dengan dialog terbanyak dapat duluan, dicocokkan jenis kelamin &amp; usianya. Tanpa centang = AI memilih sendiri.</span>
+            <div id="dub-pool" class="dub-pool"></div>
+          </div>
+        </div>
+        <button class="primary" id="ai-go">Buatkan cerita</button>
+        <p class="muted small" id="ai-msg">Cerita dari AI akan menggantikan isi cerita saat ini. AI bisa keliru, periksa lagi hasilnya.</p>
+      </details>
+    </div>
+    <div class="tab step" id="tab-story">
+      <div class="row wrap" id="tag-all-row"><button class="secondary" id="dress-all" title="Tambahkan objek latar, properti, efek visual, dan tokoh yang disebut di cerita">🧩 Lengkapi otomatis</button><button class="secondary" id="hook-alt" title="AI menulis 3 pembuka (hook) berbeda untuk diuji di TikTok; sisa cerita tidak berubah">🔀 3 versi pembuka</button><button class="secondary" id="tag-all" title="AI menyisipkan tag ekspresi ([marah], [tertawa], [berbisik]...) ke semua baris tanpa mengubah kata">✨ Auto tag semua baris</button><div id="hook-box" class="hook-box" hidden></div><span class="muted small" id="tag-all-msg">Lengkapi otomatis: objek, properti, efek & tokoh sesuai isi cerita. Auto tag: ekspresi suara.</span></div>
+      <div id="cast-voices"></div>
+      <div id="story-list"></div>
+      <div class="row"><button class="secondary" id="add-unit"></button></div>
+    </div>
+    <div class="tab step" id="tab-chars" hidden>
+      <div id="char-list"></div>
+      <button class="secondary" id="add-char">＋ Tokoh</button>
+    </div>
+    <div class="tab step" id="tab-settings" hidden>
+      <div class="card" id="settings-form"></div>
+    </div>
+  </section>
+
+  <aside class="preview-col">
+    <div class="phone" id="phone">
+      <div class="phone-inner" id="phone-inner"><iframe id="player" title="Pratinjau" scrolling="no"></iframe></div>
+      <div class="draft-flag" id="draft-flag">Pratinjau tanpa suara (durasi perkiraan)</div>
+    </div>
+    <div class="controls">
+      <button class="icon" id="play">▶</button>
+      <input type="range" id="scrub" min="0" max="1000" value="0">
+      <span id="time" class="mono">0:00 / 0:00</span>
+    </div>
+    <audio id="audio" preload="auto"></audio>
+    <div class="card actions">
+      <div class="row wrap">
+        <button class="secondary" id="btn-prepare" title="Membuat suara semua dialog lalu memperbarui pratinjau">🔊 Siapkan suara</button>
+        <select id="quality"><option value="cepat">Cepat · 720p 24fps</option><option value="hd">HD · 1080p 30fps (lebih lama)</option></select>
+        <button class="primary" id="btn-render">🎬 Render video</button>
+      </div>
+      <div id="job" class="job" hidden>
+        <div class="job-line"><span id="job-stage"></span><button class="link" id="job-cancel">Batalkan</button></div>
+        <div class="bar"><div id="job-bar"></div></div>
+      </div>
+      <div class="thumbs-box">
+        <button class="secondary" id="btn-thumbs" title="AI menulis hook dan membuat 3 cover vertikal dari momen terbaik cerita">🖼 Buat cover / thumbnail</button>
+        <div id="thumbs" class="thumbs" hidden></div>
+      </div>
+      <div id="result" hidden>
+        <video id="result-video" controls playsinline></video>
+        <a class="primary btn" id="result-dl" download>⬇ Unduh MP4</a>
+        <p class="muted small" id="result-note"></p>
+        <div class="feedback" id="feedback">
+          <span class="small">Hasil video ini menurutmu?</span>
+          <button class="secondary mini-btn" data-score="1">👍 Bagus</button>
+          <button class="secondary mini-btn" data-score="-1">👎 Kurang</button>
+          <input id="fb-note" maxlength="160" placeholder="Apa yang kurang/bagus? (opsional, membantu AI belajar)">
+          <span class="muted small" id="fb-msg">AI studio belajar dari setiap video yang kamu selesaikan dan nilai.</span>
+        </div>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<div id="toast" class="toast" hidden></div>
+<script src="/web/tagpicker.js"></script>
+<script src="/cloud.js"></script>
+</body>
+</html>
